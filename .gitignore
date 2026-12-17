@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+build/
+dist/
+*.exe
+*.o
+.vscode/
+.idea/
+*.swp
+*.log
+*.tmp
+*.bak
+.env
